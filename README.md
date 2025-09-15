@@ -5,7 +5,7 @@ MediBot Cloud interacts with users by analyzing sentences and providing relevant
 
 ---
 
-## 📌 Project Description  
+## Project Description  
 
 **MediBot Cloud** is an intelligent cloud-based medical assistant chatbot designed to support hospitals and patients with quick, reliable information.  
 
@@ -22,7 +22,7 @@ The chatbot provides **real-time assistance** by handling tasks such as:
 
 ---
 
-## ⚙️ System Overview  
+## System Overview  
 
 The system combines:  
 - A **trained intent classification model** (Keras + NLP)  
@@ -32,7 +32,7 @@ The system combines:
 
 ---
 
-## 🚀 Key Features  
+## Key Features  
 
 - Real-time patient interaction with contextual responses  
 - Handles multiple medical-related intents (BP, ADR, hospital, pharmacy)  
@@ -41,7 +41,7 @@ The system combines:
 
 ---
 
-## 📂 Tech Stack  
+## Tech Stack  
 
 - **Languages/Frameworks**: Python, Keras, NLTK, NumPy, TensorFlow  
 - **Backend**: Tornado Web Server  
@@ -51,7 +51,7 @@ The system combines:
 
 ---
 
-## 🛠️ Future Scope  
+## Future Scope  
 
 - Integration with **Electronic Health Records (EHR)** for personalization  
 - Expanding chatbot intents to cover wider healthcare services  
